@@ -10,7 +10,7 @@ export const AI_MODEL_PROVIDERS = [
   { id: "xai", label: "xAI (Grok)", baseUrl: "https://api.x.ai/v1", exampleModel: "grok-3-mini" },
   { id: "deepseek", label: "DeepSeek", baseUrl: "https://api.deepseek.com/v1", exampleModel: "deepseek-chat" },
   { id: "together", label: "Together AI", baseUrl: "https://api.together.xyz/v1", exampleModel: "meta-llama/Llama-3.3-70B-Instruct-Turbo" },
-  { id: "openrouter", label: "OpenRouter", baseUrl: "https://openrouter.ai/api/v1", exampleModel: "anthropic/claude-sonnet-4.5" },
+  { id: "openrouter", label: "OpenRouter", baseUrl: "https://openrouter.ai/api/v1", exampleModel: "anthropic/claude-sonnet-5.5" },
 ] as const;
 
 export type AiModelProviderId = (typeof AI_MODEL_PROVIDERS)[number]["id"];
